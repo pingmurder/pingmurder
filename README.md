@@ -20,4 +20,8 @@ Repo: https://github.com/pingmurder/synthesis · Live (PIN-gated): https://synth
 
 ## Background
 
-Eight years as an architect in EMC's Documentum consulting division; cloud architect since. Deep VMware experience, hands-on Proxmox, production GCP work. Available for 1099 / corp-to-corp engagements.
+AI architect and engineer with production work in agentic systems, RAG and AI-memory platforms, model evaluation, fine-tuning of small models, and judgment-model tooling, including published work on TypeSafe's Jev. Builder of Verity, a live agentic AI-memory system, and Anvil, an RL and reward-training toolset.
+
+Before the AI focus: eight years as an architect in EMC's Documentum consulting division; cloud architect since. Deep VMware experience, hands-on Proxmox, production GCP work with Compute Engine, Cloud SQL, Cloud Storage, and large production databases. Technical project management experience at EMC, Vivari Consulting, and through Solutions Prodigy.
+
+Available for 1099 / corp-to-corp engagements.
