@@ -15,6 +15,7 @@ Repo: https://github.com/pingmurder/synthesis · Live (PIN-gated): https://synth
 
 ## Writing and research
 
+- [Devlog](DEVLOG.md): short, dated notes on what actually got built and verified.
 - Two long-form articles on TypeSafe's Jev judgment model and judgment-model evaluation (X, October 2026), plus ongoing benchmark notes at https://x.com/AIArch242
 - A claim-checked research corpus (108 entries) on agent harnesses, judgment models, and post-training methods, kept as a private working tool.
 
